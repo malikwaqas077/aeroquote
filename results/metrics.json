@@ -1,0 +1,375 @@
+{
+  "n_packages": 40,
+  "per_package": [
+    {
+      "rfq_id": "RFQ-2600",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2601",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2602",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2603",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2604",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2605",
+      "truth_decision": "QUOTE",
+      "vector_decision": "QUOTE",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2606",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2607",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2608",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2609",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2610",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2611",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2612",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2613",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2614",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 0.8888888888888888
+    },
+    {
+      "rfq_id": "RFQ-2615",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2616",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2617",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2618",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2619",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2620",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2621",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2622",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2623",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2624",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2625",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2626",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2627",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2628",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2629",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2630",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2631",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2632",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2633",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2634",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2635",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2636",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 1.0
+    },
+    {
+      "rfq_id": "RFQ-2637",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 0.8888888888888888
+    },
+    {
+      "rfq_id": "RFQ-2638",
+      "truth_decision": "NO-BID",
+      "vector_decision": "NO-BID",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "NO-BID",
+      "ocr_field_acc": 0.8888888888888888
+    },
+    {
+      "rfq_id": "RFQ-2639",
+      "truth_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "vector_field_acc": 1.0,
+      "ocr_decision": "QUOTE WITH TECHNICAL QUERIES",
+      "ocr_field_acc": 1.0
+    }
+  ],
+  "vector": {
+    "part_no": 100.0,
+    "rev": 100.0,
+    "material": 100.0,
+    "finish": 100.0,
+    "ra": 100.0,
+    "envelope_mm": 100.0,
+    "quantities": 100.0,
+    "lead_weeks": 100.0,
+    "coc": 100.0,
+    "dims_f1": 100.0,
+    "specs_f1": 100.0,
+    "notes_f1": 100.0,
+    "field_accuracy_pct": 100.0,
+    "decision_agreement_pct": 100.0,
+    "flag_recall_pct": 100.0,
+    "flag_precision_pct": 100.0
+  },
+  "ocr": {
+    "part_no": 95.0,
+    "rev": 100.0,
+    "material": 97.5,
+    "finish": 100.0,
+    "ra": 100.0,
+    "envelope_mm": 100.0,
+    "quantities": 100.0,
+    "lead_weeks": 100.0,
+    "coc": 100.0,
+    "dims_f1": 100.0,
+    "specs_f1": 99.44444444444444,
+    "notes_f1": 100.0,
+    "field_accuracy_pct": 99.16666666666669,
+    "decision_agreement_pct": 100.0,
+    "flag_recall_pct": 100.0,
+    "flag_precision_pct": 98.6842105263158
+  },
+  "truth_decisions": {
+    "QUOTE": 1,
+    "QUOTE WITH TECHNICAL QUERIES": 28,
+    "NO-BID": 11
+  },
+  "quote_model": {
+    "n_train": 640,
+    "n_test": 160,
+    "cycle_mape_model_pct": 11.014245388598313,
+    "cycle_mape_rule_pct": 42.00664918767288,
+    "p10_p90_coverage_pct": 69.375,
+    "setup_mae_h": 0.3864975663768221
+  },
+  "build_seconds": 208.8
+}

@@ -1,0 +1,13 @@
+streamlit>=1.40
+pandas
+numpy
+matplotlib
+scikit-learn
+pdfplumber
+pyyaml
+pillow
+rapidocr-onnxruntime
+anthropic
+pytest
+playwright
+imageio-ffmpeg

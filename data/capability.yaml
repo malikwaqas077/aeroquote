@@ -1,0 +1,37 @@
+# Invented capability and compliance matrix for a mid-size aerospace machine shop.
+# In a real deployment this would be owned by Quality and Engineering, not hard-coded.
+machines:
+  five_axis_envelope_mm: [1000, 600, 500]
+  machine_rate_gbp_per_h: 85
+tolerances:
+  tightest_linear_pm_mm: 0.01      # +/- achievable on the machining centres with in-process probing
+  tightest_bore_band_mm: 0.01      # total band on reamed bores
+  best_ra_um: 0.4
+materials:   # status: stocked | approved | not_approved ; price per kg
+  AL7075:   {status: stocked,      price_gbp_kg: 6,  machinability: 1.0, label: "Al 7075-T7351"}
+  AL2024:   {status: stocked,      price_gbp_kg: 6,  machinability: 1.0, label: "Al 2024-T351"}
+  TI64:     {status: stocked,      price_gbp_kg: 35, machinability: 3.2, label: "Ti-6Al-4V"}
+  SS174:    {status: stocked,      price_gbp_kg: 9,  machinability: 2.4, label: "17-4PH stainless"}
+  IN718:    {status: approved,     price_gbp_kg: 60, machinability: 4.5, label: "Inconel 718", lead_weeks: 8}
+  ALLI2050: {status: not_approved, price_gbp_kg: 25, machinability: 1.1, label: "Al-Li 2050"}
+processes:   # route: in_house | subcontract_nadcap | review | none_available
+  ANODISE_II:    {route: subcontract_nadcap, per_part: 4,  lot: 120, weeks: 1, label: "Anodise MIL-A-8625 Type II"}
+  CAA:           {route: review, per_part: 6, lot: 180, weeks: 2, label: "Chromic acid anodise",
+                  why: "Chromate process under REACH authorisation; confirm supplier still approved or propose TSA/sulphuric alternative"}
+  PASSIVATE:     {route: in_house, per_part: 1.5, lot: 40, weeks: 0, label: "Passivate AMS 2700"}
+  CADMIUM:       {route: none_available, label: "Cadmium plate",
+                  why: "No approved cadmium plating source; ask customer for a zinc-nickel alternative"}
+  BMS_PRIME:     {route: review, per_part: 5, lot: 150, weeks: 1, label: "Prime per BMS 10-11",
+                  why: "Customer-proprietary spec: need the current revision and confirmation our painter is approved"}
+  NONE:          {route: in_house, per_part: 0, lot: 0, weeks: 0, label: "No finish"}
+  NDT_PENETRANT: {route: subcontract_nadcap, per_part: 6, lot: 90, weeks: 1, label: "Penetrant inspection ASTM E1417"}
+  SHOT_PEEN:     {route: subcontract_nadcap, per_part: 8, lot: 150, weeks: 1, label: "Shot peen AMS 2430"}
+  HEAT_TREAT:    {route: subcontract_nadcap, per_part: 0, lot: 250, weeks: 1, label: "Heat treat AMS 2770"}
+  FAI:           {route: in_house, per_part: 0, lot: 450, weeks: 0, label: "First article inspection AS9102"}
+  MARKING:       {route: in_house, per_part: 0.5, lot: 0, weeks: 0, label: "Part marking AS478"}
+  DEBURR:        {route: in_house, per_part: 0, lot: 0, weeks: 0, label: "Deburr / edge break"}
+  ITAR:          {route: review, per_part: 0, lot: 0, weeks: 0, label: "Export controlled (ITAR)",
+                  why: "Confirm export licence / technical data handling before the drawing is shared or work accepted"}
+commercial:
+  margin: 0.22
+  base_lead_weeks: 3

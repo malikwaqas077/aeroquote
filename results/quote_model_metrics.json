@@ -1,0 +1,8 @@
+{
+  "n_train": 640,
+  "n_test": 160,
+  "cycle_mape_model_pct": 11.014245388598313,
+  "cycle_mape_rule_pct": 42.00664918767288,
+  "p10_p90_coverage_pct": 69.375,
+  "setup_mae_h": 0.3864975663768221
+}
