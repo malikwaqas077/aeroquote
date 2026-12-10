@@ -24,7 +24,7 @@ drawing (scan) ─────────► OCR ──────┘         
                          Claude (or template) ─► customer reply with numbered technical queries
 ```
 
-▶ **Demo video:** see the [v0.1.0 release](https://github.com/malikwaqas077/aeroquote/releases/tag/v0.1.0) (about 2 minutes)
+▶ **Demo video:** see the [v0.1.0 release](https://github.com/malikwaqas077/aeroquote/releases/tag/v0.1.0) (about 70 seconds)
 
 > Everything here is synthetic: the customers, part numbers, drawings, prices, capability matrix and "historical
 > jobs" are invented. Real public specification numbers (AMS, MIL, ASTM, AS) are used only as labels.
