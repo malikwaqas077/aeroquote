@@ -24,6 +24,8 @@ drawing (scan) ─────────► OCR ──────┘         
                          Claude (or template) ─► customer reply with numbered technical queries
 ```
 
+🌐 **Live demo:** https://waqas-thinkcentre-m91p.tail92ae0.ts.net/aeroquote/ (hosted from a home server, so it may occasionally be offline)
+
 ▶ **Demo video:** see the [v0.1.0 release](https://github.com/malikwaqas077/aeroquote/releases/tag/v0.1.0) (about 70 seconds)
 
 > Everything here is synthetic: the customers, part numbers, drawings, prices, capability matrix and "historical
