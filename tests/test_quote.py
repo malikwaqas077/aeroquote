@@ -34,3 +34,10 @@ def test_end_to_end_and_template_reply(pkgs, model):
     assert ps[0].part_no in txt
     if any(c["status"] != "OK" for c in res["checks"]):
         assert "TQ1." in txt
+
+
+def test_daily_claude_quota(tmp_path, monkeypatch):
+    from aeroquote import assistant
+    monkeypatch.setattr(assistant, "_COUNTER", tmp_path / "c.json")
+    monkeypatch.setattr(assistant, "DAILY_LIMIT", 2)
+    assert [assistant._take_quota() for _ in range(3)] == [True, True, False]

@@ -8,8 +8,27 @@ from __future__ import annotations
 
 import json
 import os
+from datetime import date
+from pathlib import Path
 
 MODEL = "claude-opus-5-5"
+DAILY_LIMIT = int(os.environ.get("AEROQUOTE_DAILY_CLAUDE_LIMIT", "40"))
+_COUNTER = Path(os.environ.get("AEROQUOTE_COUNTER", Path(__file__).resolve().parents[1] / "results" / ".claude_calls.json"))
+
+
+def _take_quota() -> bool:
+    """Public demo guard: at most DAILY_LIMIT Claude calls per day, then the offline template."""
+    today = date.today().isoformat()
+    try:
+        data = json.loads(_COUNTER.read_text())
+    except Exception:
+        data = {}
+    n = data.get(today, 0)
+    if n >= DAILY_LIMIT:
+        return False
+    _COUNTER.parent.mkdir(parents=True, exist_ok=True)
+    _COUNTER.write_text(json.dumps({today: n + 1}))
+    return True
 
 
 def claude_available() -> bool:
@@ -38,7 +57,7 @@ def template_reply(result: dict, customer: str, part_no: str, rev: str) -> str:
 def draft_reply(result: dict, customer: str, part_no: str, rev: str) -> tuple[str, str]:
     """Returns (text, engine) where engine is 'claude' or 'template'."""
     fallback = template_reply(result, customer, part_no, rev)
-    if not claude_available():
+    if not claude_available() or not _take_quota():
         return fallback, "template"
     try:
         import anthropic
